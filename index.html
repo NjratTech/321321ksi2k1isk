@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Некий message</title>
+    <style>
+        /* Подключаем красивые шрифты */
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Lobster&display=swap');
+
+        body {
+            /* === НОВЫЙ КРАСИВЫЙ ФОН === */
+            /* Создаем плавный градиент из нескольких цветов */
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #a1c4fd 100%);
+            background-attachment: fixed; /* Фон не будет скроллиться вместе с текстом */
+            
+            /* Используем более современный шрифт */
+            font-family: 'Montserrat', sans-serif; 
+            
+            color: #333;
+            margin: 0;
+            padding: 20px; /* Отступы по краям экрана */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        /* === СТИЛЬ "МАТОВОГО СТЕКЛА" (GLASSMORPHISM) === */
+        .container {
+            /* 1. Полупрозрачный фон */
+            background: rgba(255, 255, 255, 0.25);
+            
+            /* 2. Размытие фона под блоком (главный эффект!) */
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px); /* Для поддержки в Safari */
+            
+            /* 3. Тонкая светлая рамка для ощущения краев стекла */
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            
+            /* 4. Более мягкая тень */
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+            
+            /* Скругляем углы еще сильнее */
+            border-radius: 20px;
+            
+            padding: 40px;
+            max-width: 600px; /* Максимальная ширина, чтобы на ПК не было слишком широко */
+            width: 100%; /* Занимает всю доступную ширину на телефонах */
+            box-sizing: border-box; /* Чтобы padding не ломал размеры */
+        }
+        
+        h1 {
+            font-family: 'Lobster', cursive;
+            color: #d81b60; /* Более глубокий розовый цвет */
+            font-size: 3em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1); /* Легкая тень для объема */
+        }
+        
+        p {
+            font-size: 1.2em;
+            line-height: 1.7; /* Чуть больше межстрочный интервал для читаемости */
+            color: #1a1a1a; /* Почти черный, но мягче */
+        }
+        
+        .heart {
+            font-size: 4em;
+            color: #d81b60;
+            margin-top: 20px;
+            animation: beat 1.2s infinite; /* Сделал анимацию чуть медленнее */
+        }
+        
+        /* Анимация для сердечка */
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Ксеняяяяяя</h1>
+
+        <p>
+            Ксень как же ты ахуенна и просто насколько ж сильно я тебя люблю. Ты мой ангелочек, ведь каждый день и каждая секунда проведённая с тобой - лучшая в моей жизни, когда я вижу тебя или слышу твой мили голос моё настроение ну тупавверх летит нудя. Ты можешь сделать самым ярким даже самый пасмурный день, а ещё я просто обожаю твой смех, он для меня ряльна как музыка, смейся и улыбайся почаще ксень :3
+        </p>
+        <p>
+            Спасибо тебе за то, что ты у меня есть, я очень сильно тебя люблюююююююююююююююю
+        </p>
+
+        <div class="heart">❤️</div>
+    </div>
+</body>
+</html>
